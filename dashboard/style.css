@@ -713,3 +713,115 @@ body {
         font-size: 18px;
     }
 }
+/* =========================
+   HEADER ACTIONS
+========================= */
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+/* BOTÃO ADICIONAR PRODUTO */
+
+.add-product-button {
+    height: 46px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 0 16px;
+
+    border: 1px solid #ff5a36;
+    border-radius: 10px;
+
+    background: #fff;
+    color: #ff5a36;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+.add-product-button span {
+    font-size: 22px;
+    line-height: 1;
+}
+
+.add-product-button:hover {
+    background: #ff5a36;
+    color: #fff;
+}
+
+
+/* CARRINHO */
+
+.cart-button {
+    height: 46px;
+
+    border: none;
+
+    background: #fff;
+
+    padding: 12px 16px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+}
+
+.cart-button strong {
+    width: 22px;
+    height: 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #ff5a36;
+    color: white;
+
+    border-radius: 50%;
+
+    font-size: 11px;
+}
+
+@media (max-width: 600px) {
+
+    .header-actions {
+        gap: 8px;
+    }
+
+    .add-product-button {
+        width: 42px;
+        padding: 0;
+
+        justify-content: center;
+    }
+
+    .add-product-button {
+        font-size: 0;
+    }
+
+    .add-product-button span {
+        font-size: 24px;
+    }
+
+    .cart-button span {
+        display: none;
+    }
+}
