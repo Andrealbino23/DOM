@@ -576,3 +576,9 @@ function carregarFormularioProdutos() {
 
 </div>`
 }
+
+function closeModal() {
+    let modal = document.querySelector("#product-modal")
+    let body = document.querySelector("body")
+    body.removeChild(modal)
+}
