@@ -426,3 +426,153 @@ carregarBebidas(produtos)
 carregarCombos(produtos)
 carregarSobremesas(produtos)
 carregarPorcoes(produtos)
+
+
+function carregarFormularioProdutos() {
+    let button = document.querySelector("#add-product-button")
+    let body = document.querySelector("body")
+    body.innerHTML += `<!-- MODAL -->
+<div class="modal-overlay" id="product-modal">
+
+    <div class="product-modal">
+
+        <div class="modal-header">
+            <div>
+                <h2>Cadastrar produto</h2>
+                <p>Adicione um novo produto ao cardápio.</p>
+            </div>
+
+            <button class="modal-close" id="modal-close">
+                &times;
+            </button>
+        </div>
+
+
+        <form class="product-form">
+
+            <!-- NOME -->
+            <div class="form-group">
+                <label for="product-name">
+                    Nome do produto
+                </label>
+
+                <input
+                    type="text"
+                    id="product-name"
+                    placeholder="Ex: Hambúrguer artesanal"
+                >
+            </div>
+
+
+            <!-- DESCRIÇÃO -->
+            <div class="form-group">
+                <label for="product-description">
+                    Descrição
+                </label>
+
+                <textarea
+                    id="product-description"
+                    placeholder="Descreva o produto..."
+                ></textarea>
+            </div>
+
+
+            <div class="form-row">
+
+                <!-- PREÇO -->
+                <div class="form-group">
+                    <label for="product-price">
+                        Preço
+                    </label>
+
+                    <input
+                        type="number"
+                        id="product-price"
+                        placeholder="0,00"
+                        step="0.01"
+                    >
+                </div>
+
+
+                <!-- CATEGORIA -->
+                <div class="form-group">
+                    <label for="product-category">
+                        Categoria
+                    </label>
+
+                    <select id="product-category">
+
+                        <option value="">
+                            Selecione
+                        </option>
+
+                        <option value="entrada">
+                            Entradas
+                        </option>
+
+                        <option value="prato-principal">
+                            Prato Principal
+                        </option>
+
+                        <option value="bebida">
+                            Bebidas
+                        </option>
+
+                        <option value="combo">
+                            Combos
+                        </option>
+
+                        <option value="sobremesa">
+                            Sobremesas
+                        </option>
+
+                        <option value="porcao">
+                            Porções
+                        </option>
+
+                    </select>
+                </div>
+
+            </div>
+
+
+            <!-- IMAGEM -->
+            <div class="form-group">
+
+                <label for="product-image">
+                    Imagem do produto
+                </label>
+                <input
+                        type="text"
+                        id="product-image"
+                >
+
+            </div>
+
+
+            <!-- BOTÕES -->
+            <div class="modal-footer">
+
+                <button
+                    type="button"
+                    class="button-cancel"
+                    id="modal-cancel"
+                >
+                    Cancelar
+                </button>
+
+                <button
+                    type="submit"
+                    class="button-save"
+                >
+                    Cadastrar produto
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>`
+}
