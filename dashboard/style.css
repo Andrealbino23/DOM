@@ -1197,3 +1197,216 @@ body {
     }
 
 }
+/* =========================
+   CONTEÚDO DO MODAL
+========================= */
+
+.product-form {
+    padding: 25px 28px 28px;
+}
+
+
+/* =========================
+   IMAGEM
+========================= */
+
+.image-input {
+    position: relative;
+
+    height: 110px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px dashed #ddd;
+    border-radius: 12px;
+
+    background: #fafafa;
+    color: #999;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition:
+        border-color 0.2s ease,
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+.image-input:hover {
+    border-color: #ff5a36;
+    background: #fff8f5;
+    color: #ff5a36;
+}
+
+.image-input span {
+    pointer-events: none;
+}
+
+.image-input input {
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    opacity: 0;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .product-form {
+        padding: 20px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .modal-footer {
+        flex-direction: column-reverse;
+    }
+
+    .button-cancel,
+    .button-save {
+        width: 100%;
+    }
+
+}
+/* =========================
+   FOOD CARD ACTIONS
+========================= */
+
+.food-card-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.food-card-action {
+    width: 38px;
+    height: 38px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    font-size: 16px;
+    line-height: 1;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+}
+
+/* BOTÃO EDITAR */
+
+.edit-action {
+    background: #f0f4ff;
+    color: #4a6cf7;
+}
+
+.edit-action:hover {
+    background: #dce4ff;
+    transform: scale(1.08);
+}
+
+/* BOTÃO DELETAR */
+
+.delete-action {
+    background: #fff0ee;
+    color: #e74c3c;
+}
+
+.delete-action:hover {
+    background: #ffe0dc;
+    transform: scale(1.08);
+}
+
+/* BOTÃO ADICIONAR (seu botão original adaptado) */
+
+.food-card-button {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #ff5a36;
+    color: #fff;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+
+    flex-shrink: 0;
+}
+
+.food-card-button span {
+    font-size: 24px;
+    font-weight: 300;
+    line-height: 1;
+}
+
+.food-card-button:hover {
+    background: #e94b29;
+    transform: scale(1.08);
+}
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 600px) {
+    .food-card-actions {
+        gap: 4px;
+    }
+
+    .food-card-action {
+        width: 34px;
+        height: 34px;
+
+        font-size: 14px;
+    }
+
+    .food-card-button {
+        width: 34px;
+        height: 34px;
+    }
+
+    .food-card-button span {
+        font-size: 20px;
+    }
+}
+
+/* =========================
+   ANIMAÇÃO DE CLICK
+========================= */
+
+.food-card-action:active,
+.food-card-button:active {
+    transform: scale(0.92);
+}
